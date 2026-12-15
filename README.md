@@ -34,6 +34,8 @@ This guide is offered as a helpful reference from the Area 53 Chairperson's desk
 
 ## Recent updates
 
+- Checked the guide's Guidelines references against the July 2026 Guidelines: the one-month agenda notice now cites Article VII §3b; "Website/Tech" now reads Communication Services; the $300 budget line now cites Article XIII §4 and no longer ties it to two-thirds; the Assembly and Committee lists include the Delegate, Past Delegates and the DCM Chairperson; the Guidelines amendment line notes the following Assembly (Article XIV); the closing words say which Guidelines revision the article numbers follow; the GSR School link lost its tracking-style parameters
+
 - Added a top-of-page link to Area53aa.org's GSR Support Materials page
 - Fixed a dark-mode contrast issue that made the "What's Inside" and "Helpful Links" headings hard to read, plus a few button-contrast fixes
 - Made the "Helpful Links" tiles more visually distinct with a bordered card style
